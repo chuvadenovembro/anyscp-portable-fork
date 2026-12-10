@@ -1,5 +1,7 @@
 # anySCP — fork WinSCP-style
 
+<img width="1203" height="836" alt="front" src="https://github.com/user-attachments/assets/76dd9d60-506a-46f0-99bf-2fdf52566990" />
+
 Cliente desktop de SSH/SFTP/SCP/S3 (base: [anySCP](https://github.com/macnev2013/anySCP), MIT),
 personalizado para deixar a experiência **o mais próxima possível do WinSCP**:
 painel duplo estilo Commander, bookmarks de pastas, duplicar/compactar/
